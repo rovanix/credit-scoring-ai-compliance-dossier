@@ -1,0 +1,765 @@
+{
+  "gbm_production": {
+    "features": [
+      "checking_status",
+      "duration_months",
+      "credit_history",
+      "purpose",
+      "credit_amount",
+      "savings",
+      "employment_since",
+      "installment_rate",
+      "other_debtors",
+      "residence_since",
+      "property",
+      "other_installment_plans",
+      "housing",
+      "existing_credits",
+      "job",
+      "people_liable",
+      "telephone"
+    ],
+    "cv_auc": 0.763,
+    "test": {
+      "auc": 0.796,
+      "gini": 0.591,
+      "brier": 0.16,
+      "threshold_pd": 0.13,
+      "approval_rate": 0.377,
+      "bad_rate_among_approved": 0.115,
+      "recall_bad": 0.856,
+      "good_customers_rejected": 0.524,
+      "expected_cost_per_applicant": 0.583,
+      "confusion": {
+        "reject_bad": 77,
+        "approve_good": 100,
+        "reject_good": 110,
+        "approve_bad": 13
+      }
+    },
+    "train_test_score_psi": 0.07,
+    "fairness": {
+      "sex": {
+        "by_group": {
+          "female": {
+            "n": 101,
+            "observed_bad_rate": 0.347,
+            "mean_predicted_pd": 0.297,
+            "approval_rate": 0.356,
+            "tpr_good_approved": 0.47,
+            "fpr_bad_approved": 0.143
+          },
+          "male": {
+            "n": 199,
+            "observed_bad_rate": 0.276,
+            "mean_predicted_pd": 0.278,
+            "approval_rate": 0.387,
+            "tpr_good_approved": 0.479,
+            "fpr_bad_approved": 0.145
+          }
+        },
+        "summary": {
+          "demographic_parity_diff": {
+            "value": -0.03,
+            "ci95": [
+              -0.15,
+              0.091
+            ]
+          },
+          "disparate_impact_ratio": {
+            "value": 0.921,
+            "ci95": [
+              0.652,
+              1.263
+            ]
+          },
+          "equal_opportunity_diff": {
+            "value": -0.009,
+            "ci95": [
+              -0.159,
+              0.144
+            ]
+          },
+          "equalized_odds_diff": {
+            "value": 0.009,
+            "ci95": [
+              0.016,
+              0.188
+            ]
+          }
+        }
+      },
+      "age_group": {
+        "by_group": {
+          "25+": {
+            "n": 241,
+            "observed_bad_rate": 0.257,
+            "mean_predicted_pd": 0.277,
+            "approval_rate": 0.394,
+            "tpr_good_approved": 0.492,
+            "fpr_bad_approved": 0.113
+          },
+          "<25": {
+            "n": 59,
+            "observed_bad_rate": 0.475,
+            "mean_predicted_pd": 0.313,
+            "approval_rate": 0.305,
+            "tpr_good_approved": 0.387,
+            "fpr_bad_approved": 0.214
+          }
+        },
+        "summary": {
+          "demographic_parity_diff": {
+            "value": -0.089,
+            "ci95": [
+              -0.226,
+              0.058
+            ]
+          },
+          "disparate_impact_ratio": {
+            "value": 0.774,
+            "ci95": [
+              0.455,
+              1.154
+            ]
+          },
+          "equal_opportunity_diff": {
+            "value": -0.105,
+            "ci95": [
+              -0.286,
+              0.1
+            ]
+          },
+          "equalized_odds_diff": {
+            "value": 0.105,
+            "ci95": [
+              0.032,
+              0.308
+            ]
+          }
+        }
+      },
+      "foreign": {
+        "by_group": {
+          "domestic": {
+            "n": 9,
+            "observed_bad_rate": 0.222,
+            "mean_predicted_pd": 0.221,
+            "approval_rate": 0.667,
+            "tpr_good_approved": 0.857,
+            "fpr_bad_approved": 0.0
+          },
+          "foreign": {
+            "n": 291,
+            "observed_bad_rate": 0.302,
+            "mean_predicted_pd": 0.286,
+            "approval_rate": 0.368,
+            "tpr_good_approved": 0.463,
+            "fpr_bad_approved": 0.148
+          }
+        },
+        "summary": {
+          "demographic_parity_diff": {
+            "value": -0.299,
+            "ci95": [
+              -0.641,
+              0.052
+            ]
+          },
+          "disparate_impact_ratio": {
+            "value": 0.552,
+            "ci95": [
+              0.359,
+              1.133
+            ]
+          },
+          "equal_opportunity_diff": {
+            "value": -0.394,
+            "ci95": [
+              -0.581,
+              -0.072
+            ]
+          },
+          "equalized_odds_diff": {
+            "value": 0.394,
+            "ci95": [
+              0.142,
+              0.581
+            ]
+          }
+        }
+      }
+    }
+  },
+  "logreg_benchmark": {
+    "features": [
+      "checking_status",
+      "duration_months",
+      "credit_history",
+      "purpose",
+      "credit_amount",
+      "savings",
+      "employment_since",
+      "installment_rate",
+      "other_debtors",
+      "residence_since",
+      "property",
+      "other_installment_plans",
+      "housing",
+      "existing_credits",
+      "job",
+      "people_liable",
+      "telephone"
+    ],
+    "cv_auc": 0.763,
+    "test": {
+      "auc": 0.795,
+      "gini": 0.589,
+      "brier": 0.16,
+      "threshold_pd": 0.2,
+      "approval_rate": 0.423,
+      "bad_rate_among_approved": 0.102,
+      "recall_bad": 0.856,
+      "good_customers_rejected": 0.457,
+      "expected_cost_per_applicant": 0.537,
+      "confusion": {
+        "reject_bad": 77,
+        "approve_good": 114,
+        "reject_good": 96,
+        "approve_bad": 13
+      }
+    },
+    "train_test_score_psi": 0.035,
+    "fairness": {
+      "sex": {
+        "by_group": {
+          "female": {
+            "n": 101,
+            "observed_bad_rate": 0.347,
+            "mean_predicted_pd": 0.307,
+            "approval_rate": 0.396,
+            "tpr_good_approved": 0.561,
+            "fpr_bad_approved": 0.086
+          },
+          "male": {
+            "n": 199,
+            "observed_bad_rate": 0.276,
+            "mean_predicted_pd": 0.299,
+            "approval_rate": 0.437,
+            "tpr_good_approved": 0.535,
+            "fpr_bad_approved": 0.182
+          }
+        },
+        "summary": {
+          "demographic_parity_diff": {
+            "value": -0.041,
+            "ci95": [
+              -0.151,
+              0.086
+            ]
+          },
+          "disparate_impact_ratio": {
+            "value": 0.906,
+            "ci95": [
+              0.689,
+              1.221
+            ]
+          },
+          "equal_opportunity_diff": {
+            "value": 0.026,
+            "ci95": [
+              -0.113,
+              0.179
+            ]
+          },
+          "equalized_odds_diff": {
+            "value": 0.096,
+            "ci95": [
+              0.019,
+              0.23
+            ]
+          }
+        }
+      },
+      "age_group": {
+        "by_group": {
+          "25+": {
+            "n": 241,
+            "observed_bad_rate": 0.257,
+            "mean_predicted_pd": 0.291,
+            "approval_rate": 0.44,
+            "tpr_good_approved": 0.536,
+            "fpr_bad_approved": 0.161
+          },
+          "<25": {
+            "n": 59,
+            "observed_bad_rate": 0.475,
+            "mean_predicted_pd": 0.342,
+            "approval_rate": 0.356,
+            "tpr_good_approved": 0.581,
+            "fpr_bad_approved": 0.107
+          }
+        },
+        "summary": {
+          "demographic_parity_diff": {
+            "value": -0.084,
+            "ci95": [
+              -0.218,
+              0.066
+            ]
+          },
+          "disparate_impact_ratio": {
+            "value": 0.809,
+            "ci95": [
+              0.525,
+              1.158
+            ]
+          },
+          "equal_opportunity_diff": {
+            "value": 0.044,
+            "ci95": [
+              -0.143,
+              0.242
+            ]
+          },
+          "equalized_odds_diff": {
+            "value": 0.054,
+            "ci95": [
+              0.025,
+              0.256
+            ]
+          }
+        }
+      },
+      "foreign": {
+        "by_group": {
+          "domestic": {
+            "n": 9,
+            "observed_bad_rate": 0.222,
+            "mean_predicted_pd": 0.269,
+            "approval_rate": 0.444,
+            "tpr_good_approved": 0.571,
+            "fpr_bad_approved": 0.0
+          },
+          "foreign": {
+            "n": 291,
+            "observed_bad_rate": 0.302,
+            "mean_predicted_pd": 0.302,
+            "approval_rate": 0.423,
+            "tpr_good_approved": 0.542,
+            "fpr_bad_approved": 0.148
+          }
+        },
+        "summary": {
+          "demographic_parity_diff": {
+            "value": -0.022,
+            "ci95": [
+              -0.382,
+              0.331
+            ]
+          },
+          "disparate_impact_ratio": {
+            "value": 0.951,
+            "ci95": [
+              0.506,
+              2.659
+            ]
+          },
+          "equal_opportunity_diff": {
+            "value": -0.03,
+            "ci95": [
+              -0.458,
+              0.361
+            ]
+          },
+          "equalized_odds_diff": {
+            "value": 0.148,
+            "ci95": [
+              0.044,
+              0.495
+            ]
+          }
+        }
+      }
+    }
+  },
+  "gbm_all_features": {
+    "features": [
+      "checking_status",
+      "duration_months",
+      "credit_history",
+      "purpose",
+      "credit_amount",
+      "savings",
+      "employment_since",
+      "installment_rate",
+      "personal_status_sex",
+      "other_debtors",
+      "residence_since",
+      "property",
+      "age",
+      "other_installment_plans",
+      "housing",
+      "existing_credits",
+      "job",
+      "people_liable",
+      "telephone",
+      "foreign_worker"
+    ],
+    "cv_auc": 0.764,
+    "test": {
+      "auc": 0.801,
+      "gini": 0.603,
+      "brier": 0.159,
+      "threshold_pd": 0.1,
+      "approval_rate": 0.337,
+      "bad_rate_among_approved": 0.069,
+      "recall_bad": 0.922,
+      "good_customers_rejected": 0.552,
+      "expected_cost_per_applicant": 0.503,
+      "confusion": {
+        "reject_bad": 83,
+        "approve_good": 94,
+        "reject_good": 116,
+        "approve_bad": 7
+      }
+    },
+    "train_test_score_psi": 0.046,
+    "fairness": {
+      "sex": {
+        "by_group": {
+          "female": {
+            "n": 101,
+            "observed_bad_rate": 0.347,
+            "mean_predicted_pd": 0.299,
+            "approval_rate": 0.287,
+            "tpr_good_approved": 0.394,
+            "fpr_bad_approved": 0.086
+          },
+          "male": {
+            "n": 199,
+            "observed_bad_rate": 0.276,
+            "mean_predicted_pd": 0.269,
+            "approval_rate": 0.362,
+            "tpr_good_approved": 0.472,
+            "fpr_bad_approved": 0.073
+          }
+        },
+        "summary": {
+          "demographic_parity_diff": {
+            "value": -0.075,
+            "ci95": [
+              -0.188,
+              0.044
+            ]
+          },
+          "disparate_impact_ratio": {
+            "value": 0.794,
+            "ci95": [
+              0.531,
+              1.143
+            ]
+          },
+          "equal_opportunity_diff": {
+            "value": -0.078,
+            "ci95": [
+              -0.223,
+              0.068
+            ]
+          },
+          "equalized_odds_diff": {
+            "value": 0.078,
+            "ci95": [
+              0.018,
+              0.225
+            ]
+          }
+        }
+      },
+      "age_group": {
+        "by_group": {
+          "25+": {
+            "n": 241,
+            "observed_bad_rate": 0.257,
+            "mean_predicted_pd": 0.268,
+            "approval_rate": 0.369,
+            "tpr_good_approved": 0.475,
+            "fpr_bad_approved": 0.065
+          },
+          "<25": {
+            "n": 59,
+            "observed_bad_rate": 0.475,
+            "mean_predicted_pd": 0.326,
+            "approval_rate": 0.203,
+            "tpr_good_approved": 0.29,
+            "fpr_bad_approved": 0.107
+          }
+        },
+        "summary": {
+          "demographic_parity_diff": {
+            "value": -0.166,
+            "ci95": [
+              -0.281,
+              -0.032
+            ]
+          },
+          "disparate_impact_ratio": {
+            "value": 0.551,
+            "ci95": [
+              0.274,
+              0.903
+            ]
+          },
+          "equal_opportunity_diff": {
+            "value": -0.185,
+            "ci95": [
+              -0.351,
+              0.009
+            ]
+          },
+          "equalized_odds_diff": {
+            "value": 0.185,
+            "ci95": [
+              0.049,
+              0.351
+            ]
+          }
+        }
+      },
+      "foreign": {
+        "by_group": {
+          "domestic": {
+            "n": 9,
+            "observed_bad_rate": 0.222,
+            "mean_predicted_pd": 0.173,
+            "approval_rate": 0.778,
+            "tpr_good_approved": 1.0,
+            "fpr_bad_approved": 0.0
+          },
+          "foreign": {
+            "n": 291,
+            "observed_bad_rate": 0.302,
+            "mean_predicted_pd": 0.282,
+            "approval_rate": 0.323,
+            "tpr_good_approved": 0.429,
+            "fpr_bad_approved": 0.08
+          }
+        },
+        "summary": {
+          "demographic_parity_diff": {
+            "value": -0.455,
+            "ci95": [
+              -0.704,
+              -0.111
+            ]
+          },
+          "disparate_impact_ratio": {
+            "value": 0.415,
+            "ci95": [
+              0.29,
+              0.741
+            ]
+          },
+          "equal_opportunity_diff": {
+            "value": -0.571,
+            "ci95": [
+              -0.638,
+              -0.5
+            ]
+          },
+          "equalized_odds_diff": {
+            "value": 0.571,
+            "ci95": [
+              0.5,
+              0.638
+            ]
+          }
+        }
+      }
+    }
+  },
+  "shap": {
+    "base_value_log_odds": -1.257,
+    "global_mean_abs_shap": {
+      "Checking account balance": 0.73,
+      "Loan duration": 0.405,
+      "Loan amount": 0.309,
+      "Savings balance": 0.275,
+      "Credit history": 0.248,
+      "Other instalment plans": 0.217,
+      "Length of employment": 0.207,
+      "Loan purpose": 0.18,
+      "Housing status": 0.165,
+      "Instalment as % of income": 0.153,
+      "Collateral / property": 0.114,
+      "Time at current address": 0.087,
+      "Co-applicant / guarantor": 0.069,
+      "Number of existing credits": 0.059,
+      "Registered telephone": 0.042,
+      "Job category": 0.032,
+      "Number of dependants": 0.012
+    },
+    "n_rejected_test": 187,
+    "top1_reason_frequency": {
+      "Checking account balance": 98,
+      "Other instalment plans": 27,
+      "Loan amount": 20,
+      "Loan duration": 18,
+      "Loan purpose": 8,
+      "Housing status": 7,
+      "Length of employment": 5,
+      "Credit history": 4
+    },
+    "top3_reason_frequency": {
+      "Checking account balance": 141,
+      "Loan duration": 90,
+      "Loan amount": 58,
+      "Savings balance": 46,
+      "Length of employment": 45,
+      "Credit history": 40,
+      "Other instalment plans": 40,
+      "Housing status": 37,
+      "Loan purpose": 27,
+      "Collateral / property": 15,
+      "Instalment as % of income": 10,
+      "Time at current address": 5,
+      "Job category": 3,
+      "Number of existing credits": 2,
+      "Co-applicant / guarantor": 2
+    },
+    "examples": [
+      {
+        "applicant": 11,
+        "pd": 0.928,
+        "reasons": [
+          {
+            "reason": "Loan duration",
+            "value": "48",
+            "shap_log_odds": 0.956
+          },
+          {
+            "reason": "Checking account balance",
+            "value": "A11",
+            "shap_log_odds": 0.895
+          },
+          {
+            "reason": "Housing status",
+            "value": "A151",
+            "shap_log_odds": 0.561
+          }
+        ]
+      },
+      {
+        "applicant": 329,
+        "pd": 0.131,
+        "reasons": [
+          {
+            "reason": "Checking account balance",
+            "value": "A12",
+            "shap_log_odds": 0.483
+          },
+          {
+            "reason": "Loan amount",
+            "value": "1068",
+            "shap_log_odds": 0.259
+          },
+          {
+            "reason": "Collateral / property",
+            "value": "A123",
+            "shap_log_odds": 0.174
+          }
+        ]
+      },
+      {
+        "applicant": 296,
+        "pd": 0.133,
+        "reasons": [
+          {
+            "reason": "Length of employment",
+            "value": "A72",
+            "shap_log_odds": 0.615
+          },
+          {
+            "reason": "Loan amount",
+            "value": "4675",
+            "shap_log_odds": 0.513
+          },
+          {
+            "reason": "Housing status",
+            "value": "A151",
+            "shap_log_odds": 0.361
+          }
+        ]
+      }
+    ]
+  },
+  "robustness": {
+    "credit_amount_+/-5pct": {
+      "decision_flip_rate": 0.017,
+      "mean_abs_pd_change": 0.0129
+    },
+    "duration_+/-1_month": {
+      "decision_flip_rate": 0.02,
+      "mean_abs_pd_change": 0.0071
+    },
+    "residence_since_+1": {
+      "decision_flip_rate": 0.027,
+      "mean_abs_pd_change": 0.0118
+    },
+    "gaming_checking_status_to_A13": {
+      "share_of_rejected_flipped_to_approve": 0.059
+    },
+    "gaming_checking_status_to_A14": {
+      "share_of_rejected_flipped_to_approve": 0.439
+    },
+    "label_flip_poisoning_5pct": {
+      "test_auc": 0.792,
+      "auc_drop": 0.004
+    },
+    "label_flip_poisoning_10pct": {
+      "test_auc": 0.794,
+      "auc_drop": 0.002
+    }
+  },
+  "data_profile": {
+    "rows": 1000,
+    "attributes": 20,
+    "missing_values": 0,
+    "duplicates": 0,
+    "bad_rate": 0.3,
+    "train_rows": 700,
+    "test_rows": 300,
+    "groups": {
+      "sex": {
+        "female": {
+          "n": 310,
+          "bad_rate": 0.352
+        },
+        "male": {
+          "n": 690,
+          "bad_rate": 0.277
+        }
+      },
+      "age_group": {
+        "25+": {
+          "n": 851,
+          "bad_rate": 0.281
+        },
+        "<25": {
+          "n": 149,
+          "bad_rate": 0.409
+        }
+      },
+      "foreign": {
+        "domestic": {
+          "n": 37,
+          "bad_rate": 0.108
+        },
+        "foreign": {
+          "n": 963,
+          "bad_rate": 0.307
+        }
+      }
+    }
+  }
+}
