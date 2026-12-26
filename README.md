@@ -50,3 +50,6 @@ Version 0.1. The bank, its volumes and its cloud set-up are illustrative assumpt
 
 ## Data source
 Hofmann, H. (1994). Statlog (German Credit Data). UCI Machine Learning Repository. https://doi.org/10.24432/C5NC77 (CC BY 4.0).
+
+## License
+Code and documentation: Apache License 2.0 (see [LICENSE](LICENSE)). The German Credit data remain under their original CC BY 4.0 licence.
